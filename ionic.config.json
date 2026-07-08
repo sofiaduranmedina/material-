@@ -1,0 +1,7 @@
+{
+  "name": "AppADSO",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
