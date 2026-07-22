@@ -1,0 +1,322 @@
+<ion-header>
+
+  <ion-toolbar color="primary">
+
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+
+
+    <ion-title>
+      Aprendices
+    </ion-title>
+
+
+    <ion-buttons slot="end">
+
+      <ion-button>
+        <ion-icon name="search"></ion-icon>
+      </ion-button>
+
+    </ion-buttons>
+
+
+  </ion-toolbar>
+
+</ion-header>
+
+
+
+<ion-content>
+
+
+  <!-- Barra de búsqueda -->
+
+  <ion-searchbar
+
+    placeholder="Buscar aprendiz"
+
+    [(ngModel)]="textoBuscar"
+
+    (ionInput)="buscarAprendiz($event)">
+
+  </ion-searchbar>
+
+
+
+
+  <ion-list>
+
+
+    <ion-item
+
+      *ngFor="let aprendiz of aprendicesFiltrados"
+
+      lines="none"
+
+      class="card-aprendiz">
+
+
+
+      <div
+
+        slot="start"
+
+        class="avatar"
+
+        [ngClass]="aprendiz.color">
+
+
+        {{aprendiz.iniciales}}
+
+
+      </div>
+
+
+
+
+
+      <ion-label>
+
+
+        <h2>
+
+          {{aprendiz.nombre}}
+
+        </h2>
+
+
+
+        <p>
+
+          {{aprendiz.correo}}
+
+        </p>
+
+
+      </ion-label>
+
+
+
+
+
+      <ion-badge color="success">
+
+        Activo
+
+      </ion-badge>
+
+
+
+
+    </ion-item>
+
+
+
+  </ion-list>
+
+
+
+
+
+
+  <!-- BOTON AGREGAR APRENDIZ -->
+
+
+  <ion-fab
+
+    vertical="bottom"
+
+    horizontal="end">
+
+
+    <ion-fab-button
+
+      (click)="irRegistro()">
+
+
+
+      <ion-icon name="add"></ion-icon>
+
+
+
+    </ion-fab-button>
+
+
+
+  </ion-fab>
+
+
+
+
+
+</ion-content>
+
+
+
+
+
+
+
+
+<!-- BARRA INFERIOR -->
+
+
+<ion-footer>
+
+
+  <ion-toolbar>
+
+
+
+    <div class="menu-inferior">
+
+
+
+
+
+      <div
+
+        class="item-menu"
+
+        (click)="irInicio()">
+
+
+
+        <ion-icon name="home"></ion-icon>
+
+
+        <ion-label>
+
+          Inicio
+
+        </ion-label>
+
+
+
+      </div>
+
+
+
+
+
+
+
+      <div
+
+        class="item-menu"
+
+        (click)="irAprendices()">
+
+
+
+        <ion-icon name="people"></ion-icon>
+
+
+
+        <ion-label>
+
+          Aprendices
+
+        </ion-label>
+
+
+
+      </div>
+
+
+
+
+
+
+
+      <div
+
+        class="item-menu"
+
+        (click)="irRegistro()">
+
+
+
+        <ion-icon name="clipboard"></ion-icon>
+
+
+
+        <ion-label>
+
+          Registro
+
+        </ion-label>
+
+
+
+      </div>
+
+
+
+
+
+
+
+      <div
+
+        class="item-menu"
+
+        (click)="irReportes()">
+
+
+
+        <ion-icon name="stats-chart"></ion-icon>
+
+
+
+        <ion-label>
+
+          Reportes
+
+        </ion-label>
+
+
+
+      </div>
+
+
+
+
+
+
+
+      <div
+
+        class="item-menu"
+
+        (click)="irPerfil()">
+
+
+
+        <ion-icon name="person"></ion-icon>
+
+
+
+        <ion-label>
+
+          Perfil
+
+        </ion-label>
+
+
+
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+  </ion-toolbar>
+
+
+</ion-footer>

@@ -1,0 +1,54 @@
+ion-content{
+  --background:#f5f5f5;
+}
+
+ion-searchbar{
+  padding:10px;
+}
+
+.card-aprendiz{
+  margin:10px;
+  border-radius:15px;
+  --background:white;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.avatar{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  font-weight:bold;
+}
+
+.azul{
+  background:#2f6df6;
+}
+
+.verde{
+  background:#2fb344;
+}
+
+.menu-inferior{
+  display:flex;
+  justify-content:space-around;
+  text-align:center;
+}
+
+.item-menu{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.item-menu ion-icon{
+  font-size:22px;
+}
+
+ion-badge{
+  border-radius:20px;
+  padding:8px 12px;
+}

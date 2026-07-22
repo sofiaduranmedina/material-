@@ -1,0 +1,273 @@
+<ion-header>
+
+  <ion-toolbar color="primary">
+
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+
+    <ion-title>
+      Registro de Aprendiz
+    </ion-title>
+
+  </ion-toolbar>
+
+</ion-header>
+
+
+<ion-content>
+
+  <div class="container">
+
+
+    <ion-item>
+
+      <ion-label position="stacked">
+        Nombre Completo
+      </ion-label>
+
+      <ion-input
+        [(ngModel)]="nombre"
+        placeholder="Ingrese el nombre">
+      </ion-input>
+
+    </ion-item>
+
+
+
+    <ion-item>
+
+      <ion-label position="stacked">
+        Correo Electrónico
+      </ion-label>
+
+      <ion-input
+        type="email"
+        [(ngModel)]="correo"
+        placeholder="correo@correo.com">
+      </ion-input>
+
+    </ion-item>
+
+
+
+    <ion-item>
+
+      <ion-label position="stacked">
+        Teléfono
+      </ion-label>
+
+      <ion-input
+        type="tel"
+        [(ngModel)]="telefono"
+        placeholder="3001234567">
+      </ion-input>
+
+    </ion-item>
+
+
+
+
+    <ion-item>
+
+      <ion-label position="stacked">
+        Programa de Formación
+      </ion-label>
+
+
+      <ion-select
+        [(ngModel)]="programa"
+        placeholder="Seleccione">
+
+
+        <ion-select-option value="ADSO">
+          ADSO
+        </ion-select-option>
+
+
+        <ion-select-option value="Analisis">
+          Análisis y Desarrollo de Software
+        </ion-select-option>
+
+
+        <ion-select-option value="Programacion">
+          Programación
+        </ion-select-option>
+
+
+      </ion-select>
+
+    </ion-item>
+
+
+
+
+    <ion-item>
+
+      <ion-label position="stacked">
+        Fecha de Ingreso
+      </ion-label>
+
+
+      <ion-input
+        type="date"
+        [(ngModel)]="fecha">
+      </ion-input>
+
+
+    </ion-item>
+
+
+
+
+    <ion-item>
+
+      <ion-label position="stacked">
+        Estado
+      </ion-label>
+
+
+      <ion-select
+        [(ngModel)]="estado"
+        placeholder="Seleccione">
+
+
+        <ion-select-option value="Activo">
+          Activo
+        </ion-select-option>
+
+
+        <ion-select-option value="Inactivo">
+          Inactivo
+        </ion-select-option>
+
+
+      </ion-select>
+
+
+    </ion-item>
+
+
+
+
+    <ion-button
+
+      expand="block"
+
+      color="success"
+
+      (click)="guardarAprendiz()">
+
+      Guardar
+
+    </ion-button>
+
+
+
+
+    <ion-button
+
+      expand="block"
+
+      fill="clear"
+
+      color="primary"
+
+      (click)="limpiarFormulario()">
+
+      Cancelar
+
+    </ion-button>
+
+
+
+  </div>
+
+
+</ion-content>
+
+
+
+
+
+<!-- BARRA INFERIOR -->
+
+<ion-footer>
+
+<ion-toolbar>
+
+
+<div class="menu-inferior">
+
+
+
+  <div class="item-menu" (click)="irInicio()">
+
+    <ion-icon name="home"></ion-icon>
+
+    <ion-label>
+      Inicio
+    </ion-label>
+
+  </div>
+
+
+
+
+  <div class="item-menu" (click)="irAprendices()">
+
+    <ion-icon name="people"></ion-icon>
+
+    <ion-label>
+      Aprendices
+    </ion-label>
+
+  </div>
+
+
+
+
+  <div class="item-menu activo" (click)="irRegistro()">
+
+    <ion-icon name="clipboard"></ion-icon>
+
+    <ion-label>
+      Registro
+    </ion-label>
+
+  </div>
+
+
+
+
+  <div class="item-menu" (click)="irReportes()">
+
+    <ion-icon name="stats-chart"></ion-icon>
+
+    <ion-label>
+      Reportes
+    </ion-label>
+
+  </div>
+
+
+
+
+  <div class="item-menu" (click)="irPerfil()">
+
+    <ion-icon name="person"></ion-icon>
+
+    <ion-label>
+      Perfil
+    </ion-label>
+
+  </div>
+
+
+
+</div>
+
+
+</ion-toolbar>
+
+</ion-footer>

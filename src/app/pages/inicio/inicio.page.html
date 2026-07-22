@@ -1,0 +1,197 @@
+<ion-header>
+
+  <ion-toolbar color="primary">
+
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+
+
+    <ion-title>
+      Sistema ADSO
+    </ion-title>
+
+
+  </ion-toolbar>
+
+</ion-header>
+
+
+
+
+<ion-content class="ion-padding">
+
+
+  <div class="imagen">
+
+    <img src="assets/icon/sofia.avif" alt="Bienvenido">
+
+  </div>
+
+
+
+
+  <div class="texto">
+
+    <h1>
+      Bienvenido
+    </h1>
+
+
+    <p>
+      Sistema de Gestión de Aprendices ADSO
+    </p>
+
+  </div>
+
+
+
+
+
+  <ion-card>
+
+
+    <ion-card-header>
+
+
+      <ion-card-title>
+
+
+        <ion-icon 
+          name="information-circle"
+          color="primary">
+        </ion-icon>
+
+
+        Información
+
+
+      </ion-card-title>
+
+
+    </ion-card-header>
+
+
+
+
+    <ion-card-content>
+
+      Administra los aprendices, consulta reportes y gestiona la información de manera eficiente.
+
+    </ion-card-content>
+
+
+  </ion-card>
+
+
+
+
+
+
+  <ion-button
+
+    expand="block"
+
+    color="primary"
+
+    size="large"
+
+    (click)="ingresar()">
+
+    INGRESAR
+
+  </ion-button>
+
+
+
+</ion-content>
+
+
+
+
+
+
+<ion-footer>
+
+<ion-toolbar>
+
+
+<div class="menu-inferior">
+
+
+
+  <div class="item-menu" (click)="irInicio()">
+
+    <ion-icon name="home"></ion-icon>
+
+    <ion-label>
+      Inicio
+    </ion-label>
+
+  </div>
+
+
+
+
+
+  <div class="item-menu" (click)="irAprendices()">
+
+    <ion-icon name="people"></ion-icon>
+
+    <ion-label>
+      Aprendices
+    </ion-label>
+
+  </div>
+
+
+
+
+
+  <div class="item-menu" (click)="irRegistro()">
+
+    <ion-icon name="clipboard"></ion-icon>
+
+    <ion-label>
+      Registro
+    </ion-label>
+
+  </div>
+
+
+
+
+
+  <div class="item-menu" (click)="irReportes()">
+
+    <ion-icon name="stats-chart"></ion-icon>
+
+    <ion-label>
+      Reportes
+    </ion-label>
+
+  </div>
+
+
+
+
+
+  <div class="item-menu" (click)="irPerfil()">
+
+    <ion-icon name="person"></ion-icon>
+
+    <ion-label>
+      Perfil
+    </ion-label>
+
+  </div>
+
+
+
+
+</div>
+
+
+</ion-toolbar>
+
+</ion-footer>

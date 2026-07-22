@@ -1,0 +1,111 @@
+/* Ancho del menú */
+ion-menu {
+  --width: 285px;
+}
+
+/* Fondo */
+ion-content {
+  --background: #ffffff;
+}
+
+/* Cabecera */
+.menu-header {
+  background: #1565c0;
+  color: white;
+  height: 150px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 25px;
+}
+
+/* Avatar */
+
+ion-avatar {
+  width: 65px;
+  height: 65px;
+  margin-right: 18px;
+
+  border: 3px solid white;
+  border-radius: 50%;
+}
+
+ion-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Texto usuario */
+
+.usuario h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.usuario p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #f1f1f1;
+}
+
+/* Listas */
+
+.menu-list {
+  padding: 8px 0;
+
+  /* Separa TODO del borde izquierdo */
+  margin-left: 18px;
+
+  margin-right: 12px;
+}
+
+/* Opciones */
+
+ion-item {
+  --background: transparent;
+
+  --padding-start: 14px;
+
+  --inner-padding-end: 12px;
+
+  --min-height: 54px;
+
+  border-radius: 10px;
+}
+
+/* Hover */
+
+ion-item:hover {
+  --background: #f5f5f5;
+}
+
+/* Iconos */
+
+ion-item ion-icon {
+  font-size: 22px;
+
+  color: #666;
+
+  margin-right: 18px;
+}
+
+/* Texto */
+
+ion-label {
+  font-size: 17px;
+
+  color: #222;
+}
+
+/* Línea divisoria */
+
+.menu-separador {
+  height: 1px;
+
+  background: #d8d8d8;
+
+  margin: 12px 20px;
+}

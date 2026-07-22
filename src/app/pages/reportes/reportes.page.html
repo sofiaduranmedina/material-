@@ -1,0 +1,383 @@
+<ion-header>
+
+  <ion-toolbar color="primary">
+
+
+    <ion-buttons slot="start">
+
+      <ion-menu-button></ion-menu-button>
+
+    </ion-buttons>
+
+
+
+    <ion-title>
+
+      Reportes
+
+    </ion-title>
+
+
+  </ion-toolbar>
+
+</ion-header>
+
+
+
+
+
+<ion-content>
+
+
+  <ion-grid>
+
+
+
+    <!-- TARJETAS -->
+
+
+    <ion-row>
+
+
+      <ion-col size="6">
+
+
+        <ion-card color="primary">
+
+
+          <ion-card-content>
+
+
+            <h5>
+              Aprendices
+            </h5>
+
+
+            <h1>
+              120
+            </h1>
+
+
+            <p>
+              Total
+            </p>
+
+
+          </ion-card-content>
+
+
+        </ion-card>
+
+
+      </ion-col>
+
+
+
+
+
+      <ion-col size="6">
+
+
+        <ion-card color="success">
+
+
+          <ion-card-content>
+
+
+            <h5>
+              Activos
+            </h5>
+
+
+            <h1>
+              98
+            </h1>
+
+
+            <p>
+              Activos
+            </p>
+
+
+          </ion-card-content>
+
+
+        </ion-card>
+
+
+      </ion-col>
+
+
+    </ion-row>
+
+
+
+
+
+
+
+    <ion-row>
+
+
+      <ion-col size="6">
+
+
+        <ion-card color="warning">
+
+
+          <ion-card-content>
+
+
+            <h5>
+              Inactivos
+            </h5>
+
+
+            <h1>
+              22
+            </h1>
+
+
+            <p>
+              Inactivos
+            </p>
+
+
+          </ion-card-content>
+
+
+        </ion-card>
+
+
+      </ion-col>
+
+
+
+
+
+
+      <ion-col size="6">
+
+
+        <ion-card color="tertiary">
+
+
+          <ion-card-content>
+
+
+            <h5>
+              Programas
+            </h5>
+
+
+            <h1>
+              5
+            </h1>
+
+
+            <p>
+              Programas
+            </p>
+
+
+          </ion-card-content>
+
+
+        </ion-card>
+
+
+      </ion-col>
+
+
+    </ion-row>
+
+
+
+
+
+
+
+
+    <!-- GRAFICA -->
+
+
+    <ion-row>
+
+
+      <ion-col size="12">
+
+
+        <ion-card class="chart-card">
+
+
+
+          <ion-card-header>
+
+
+            <ion-card-title>
+
+              Gráfica de Aprendices
+
+            </ion-card-title>
+
+
+          </ion-card-header>
+
+
+
+
+
+          <ion-card-content>
+
+
+            <canvas id="grafica"></canvas>
+
+
+          </ion-card-content>
+
+
+
+
+        </ion-card>
+
+
+
+      </ion-col>
+
+
+
+    </ion-row>
+
+
+
+  </ion-grid>
+
+
+
+
+
+</ion-content>
+
+
+
+
+
+
+
+
+
+<!-- MENU INFERIOR -->
+
+
+<ion-footer>
+
+
+<ion-toolbar>
+
+
+
+<div class="menu-inferior">
+
+
+
+
+
+  <div class="item-menu" (click)="irInicio()">
+
+
+    <ion-icon name="home"></ion-icon>
+
+
+    <ion-label>
+      Inicio
+    </ion-label>
+
+
+  </div>
+
+
+
+
+
+
+  <div class="item-menu" (click)="irAprendices()">
+
+
+    <ion-icon name="people"></ion-icon>
+
+
+    <ion-label>
+      Aprendices
+    </ion-label>
+
+
+  </div>
+
+
+
+
+
+
+  <div class="item-menu" (click)="irRegistro()">
+
+
+    <ion-icon name="clipboard"></ion-icon>
+
+
+    <ion-label>
+      Registro
+    </ion-label>
+
+
+  </div>
+
+
+
+
+
+
+  <div class="item-menu activo" (click)="irReportes()">
+
+
+    <ion-icon name="stats-chart"></ion-icon>
+
+
+    <ion-label>
+      Reportes
+    </ion-label>
+
+
+  </div>
+
+
+
+
+
+
+  <div class="item-menu" (click)="irPerfil()">
+
+
+    <ion-icon name="person"></ion-icon>
+
+
+    <ion-label>
+      Perfil
+    </ion-label>
+
+
+  </div>
+
+
+
+
+
+</div>
+
+
+
+
+
+</ion-toolbar>
+
+
+</ion-footer>

@@ -1,0 +1,110 @@
+.container{
+
+  padding:20px;
+
+  padding-bottom:90px;
+
+}
+
+
+/* BARRA INFERIOR */
+
+ion-footer{
+
+  position:fixed;
+
+  bottom:0;
+
+  width:100%;
+
+}
+
+
+ion-footer ion-toolbar{
+
+  --min-height:70px;
+
+  --padding-top:0;
+
+  --padding-bottom:0;
+
+}
+
+
+
+/* CONTENEDOR DE LOS ICONOS */
+
+.menu-inferior{
+
+  height:70px;
+
+  width:100%;
+
+  display:flex;
+
+  justify-content:space-around;
+
+  align-items:center;
+
+}
+
+
+
+/* CADA OPCION */
+
+.item-menu{
+
+  flex:1;
+
+  height:70px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+  color:#777;
+
+}
+
+
+
+/* ICONO */
+
+.item-menu ion-icon{
+
+  font-size:24px;
+
+  margin-bottom:5px;
+
+}
+
+
+
+/* TEXTO */
+
+.item-menu ion-label{
+
+  font-size:12px;
+
+}
+
+
+
+/* ACTIVO */
+
+.item-menu.activo{
+
+  color:#1565c0;
+
+}
+
+
+.item-menu.activo ion-icon{
+
+  color:#1565c0;
+
+}

@@ -1,0 +1,50 @@
+.fondo{
+  --background: #f4f5f8;
+}
+
+.perfil{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.avatar{
+  width: 60px;
+  height: 60px;
+  min-width: 60px;
+  border-radius: 50%;
+  background: #1976d2;
+  color: #fff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 22px;
+  font-weight: bold;
+
+  overflow: hidden;
+}
+
+.datos{
+  flex: 1;
+}
+
+.datos h2{
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+ion-card{
+  border-radius: 12px;
+}
+
+ion-item{
+  --padding-start: 0;
+}
+
+ion-button{
+  --border-radius: 8px;
+}

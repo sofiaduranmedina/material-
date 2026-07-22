@@ -1,0 +1,167 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/inicio"></ion-back-button>
+    </ion-buttons>
+
+    <ion-title>Detalle del Aprendiz</ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button>
+        <ion-icon name="ellipsis-vertical"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding fondo">
+
+  <ion-card>
+
+    <ion-card-content>
+
+      <div class="perfil">
+
+        <div class="avatar">
+          SD
+        </div>
+
+        <div class="datos">
+
+          <h2 *ngIf="!editando">{{aprendiz.nombre}}</h2>
+
+          <ion-input
+            *ngIf="editando"
+            [(ngModel)]="aprendiz.nombre">
+          </ion-input>
+
+          <ion-badge color="success">
+            Activo
+          </ion-badge>
+
+        </div>
+
+      </div>
+
+      <ion-item>
+
+        <ion-label>
+          <h3>Correo</h3>
+
+          <p *ngIf="!editando">{{aprendiz.correo}}</p>
+
+          <ion-input
+            *ngIf="editando"
+            [(ngModel)]="aprendiz.correo">
+          </ion-input>
+
+        </ion-label>
+
+      </ion-item>
+
+      <ion-item>
+
+        <ion-label>
+          <h3>Teléfono</h3>
+
+          <p *ngIf="!editando">{{aprendiz.telefono}}</p>
+
+          <ion-input
+            *ngIf="editando"
+            [(ngModel)]="aprendiz.telefono">
+          </ion-input>
+
+        </ion-label>
+
+      </ion-item>
+
+      <ion-item>
+
+        <ion-label>
+          <h3>Programa</h3>
+
+          <p *ngIf="!editando">{{aprendiz.programa}}</p>
+
+          <ion-input
+            *ngIf="editando"
+            [(ngModel)]="aprendiz.programa">
+          </ion-input>
+
+        </ion-label>
+
+      </ion-item>
+
+      <ion-item>
+
+        <ion-label>
+          <h3>Fecha de Ingreso</h3>
+
+          <p *ngIf="!editando">{{aprendiz.fechaIngreso}}</p>
+
+          <ion-input
+            *ngIf="editando"
+            [(ngModel)]="aprendiz.fechaIngreso">
+          </ion-input>
+
+        </ion-label>
+
+      </ion-item>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <ion-card>
+
+    <ion-card-header>
+      <ion-card-title>Información Adicional</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <ion-item>
+
+        <ion-label>
+          <h3>Dirección</h3>
+
+          <p *ngIf="!editando">{{aprendiz.direccion}}</p>
+
+          <ion-input
+            *ngIf="editando"
+            [(ngModel)]="aprendiz.direccion">
+          </ion-input>
+
+        </ion-label>
+
+      </ion-item>
+
+      <ion-item>
+
+        <ion-label>
+          <h3>Ciudad</h3>
+
+          <p *ngIf="!editando">{{aprendiz.ciudad}}</p>
+
+          <ion-input
+            *ngIf="editando"
+            [(ngModel)]="aprendiz.ciudad">
+          </ion-input>
+
+        </ion-label>
+
+      </ion-item>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <ion-button
+    expand="block"
+    color="primary"
+    (click)="editar()">
+
+    {{ editando ? 'GUARDAR' : 'EDITAR' }}
+
+  </ion-button>
+
+</ion-content>
