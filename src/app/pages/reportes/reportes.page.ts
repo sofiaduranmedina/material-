@@ -166,15 +166,11 @@ export class ReportesPage implements OnInit {
 
 
 
-
-
   ngOnInit() {
 
 
 
   }
-
-
 
 
 
@@ -187,11 +183,6 @@ export class ReportesPage implements OnInit {
 
 
   }
-
-
-
-
-
 
 
 
@@ -268,8 +259,6 @@ export class ReportesPage implements OnInit {
 
 
             ],
-
-
 
 
 
@@ -365,12 +354,6 @@ export class ReportesPage implements OnInit {
 
 
 
-
-
-
-
-
-
   irInicio(){
 
 
@@ -378,10 +361,6 @@ export class ReportesPage implements OnInit {
 
 
   }
-
-
-
-
 
 
 
@@ -394,11 +373,6 @@ export class ReportesPage implements OnInit {
   }
 
 
-
-
-
-
-
   irRegistro(){
 
 
@@ -408,11 +382,6 @@ export class ReportesPage implements OnInit {
   }
 
 
-
-
-
-
-
   irReportes(){
 
 
@@ -420,9 +389,6 @@ export class ReportesPage implements OnInit {
 
 
   }
-
-
-
 
 
 
